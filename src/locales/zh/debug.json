@@ -196,7 +196,9 @@
     "GetInputDeinterlaceFieldOrder": "Gets the deinterlace field order of an input.<br><br>Deinterlace Field Orders:<br><br>- `OBS_DEINTERLACE_FIELD_ORDER_TOP` - `OBS_DEINTERLACE_FIELD_ORDER_BOTTOM`<br><br>Note: Deinterlacing functionality is restricted to async inputs only.",
     "SetInputDeinterlaceFieldOrder": "Sets the deinterlace field order of an input.<br><br>Note: Deinterlacing functionality is restricted to async inputs only.",
     "SplitRecordFile": "Splits the current file being recorded into a new file.",
-    "CreateRecordChapter": "Adds a new chapter marker to the file currently being recorded.<br><br>Note: As of OBS 30.2.0, the only file format supporting this feature is Hybrid MP4."
+    "CreateRecordChapter": "Adds a new chapter marker to the file currently being recorded.<br><br>Note: As of OBS 30.2.0, the only file format supporting this feature is Hybrid MP4.",
+    "GetSceneItemBlendMethod": "Gets the blend method of a scene item.<br><br>Blend methods:<br><br>- `OBS_BLEND_METHOD_DEFAULT` - `OBS_BLEND_METHOD_SRGB_OFF`<br><br>Scenes and Groups",
+    "SetSceneItemBlendMethod": "Sets the blend method of a scene item.<br><br>Scenes and Groups"
   },
   "EventDes": {
     "ExitStarted": "OBS已开始关闭流程。",
@@ -793,6 +795,19 @@
     },
     "CreateRecordChapter": {
       "chapterName": "Name of the new chapter"
+    },
+    "GetSceneItemBlendMethod": {
+      "canvasUuid": "UUID of the canvas the scene is in, if using the sceneName field",
+      "sceneName": "Name of the scene the item is in",
+      "sceneUuid": "UUID of the scene the item is in",
+      "sceneItemId": "Numeric ID of the scene item"
+    },
+    "SetSceneItemBlendMethod": {
+      "canvasUuid": "UUID of the canvas the scene is in, if using the sceneName field",
+      "sceneName": "Name of the scene the item is in",
+      "sceneUuid": "UUID of the scene the item is in",
+      "sceneItemId": "Numeric ID of the scene item",
+      "sceneItemBlendMethod": "New blend method"
     }
   },
   "ResParamsDes": {
@@ -1367,6 +1382,9 @@
     },
     "ReplayBufferSaved": {
       "savedReplayPath": "Path of the saved replay file"
+    },
+    "GetSceneItemBlendMethod": {
+      "sceneItemBlendMethod": "Current blend method"
     }
   },
   "Actions": {

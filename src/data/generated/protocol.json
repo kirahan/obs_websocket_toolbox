@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "https://raw.githubusercontent.com/obsproject/obs-websocket/master/docs/generated/protocol.md",
-    "syncedAt": "2026-06-26T02:11:05.539Z",
+    "syncedAt": "2026-12-07T10:46:44.201Z",
     "protocolVersion": "5.x.x"
   },
   "events": [
@@ -5408,6 +5408,106 @@
               "name": "sceneItemBlendMode",
               "type": "String",
               "description": "New blend mode",
+              "required": true,
+              "valueRestrictions": "None",
+              "defaultBehavior": "N/A"
+            }
+          ],
+          "responseParams": []
+        },
+        {
+          "key": "GetSceneItemBlendMethod",
+          "title": "GetSceneItemBlendMethod",
+          "description": "Gets the blend method of a scene item.<br><br>Blend methods:<br><br>- `OBS_BLEND_METHOD_DEFAULT` - `OBS_BLEND_METHOD_SRGB_OFF`<br><br>Scenes and Groups",
+          "complexityRating": "2/5",
+          "rpcVersion": "1",
+          "websocketVersion": "5.8.0",
+          "requestParams": [
+            {
+              "name": "canvasUuid",
+              "type": "String",
+              "description": "UUID of the canvas the scene is in, if using the sceneName field",
+              "required": false,
+              "valueRestrictions": "None",
+              "defaultBehavior": "Unknown"
+            },
+            {
+              "name": "sceneName",
+              "type": "String",
+              "description": "Name of the scene the item is in",
+              "required": false,
+              "valueRestrictions": "None",
+              "defaultBehavior": "Unknown"
+            },
+            {
+              "name": "sceneUuid",
+              "type": "String",
+              "description": "UUID of the scene the item is in",
+              "required": false,
+              "valueRestrictions": "None",
+              "defaultBehavior": "Unknown"
+            },
+            {
+              "name": "sceneItemId",
+              "type": "Number",
+              "description": "Numeric ID of the scene item",
+              "required": true,
+              "valueRestrictions": ">= 0",
+              "defaultBehavior": "N/A"
+            }
+          ],
+          "responseParams": [
+            {
+              "name": "sceneItemBlendMethod",
+              "type": "String",
+              "description": "Current blend method"
+            }
+          ]
+        },
+        {
+          "key": "SetSceneItemBlendMethod",
+          "title": "SetSceneItemBlendMethod",
+          "description": "Sets the blend method of a scene item.<br><br>Scenes and Groups",
+          "complexityRating": "2/5",
+          "rpcVersion": "1",
+          "websocketVersion": "5.8.0",
+          "requestParams": [
+            {
+              "name": "canvasUuid",
+              "type": "String",
+              "description": "UUID of the canvas the scene is in, if using the sceneName field",
+              "required": false,
+              "valueRestrictions": "None",
+              "defaultBehavior": "Unknown"
+            },
+            {
+              "name": "sceneName",
+              "type": "String",
+              "description": "Name of the scene the item is in",
+              "required": false,
+              "valueRestrictions": "None",
+              "defaultBehavior": "Unknown"
+            },
+            {
+              "name": "sceneUuid",
+              "type": "String",
+              "description": "UUID of the scene the item is in",
+              "required": false,
+              "valueRestrictions": "None",
+              "defaultBehavior": "Unknown"
+            },
+            {
+              "name": "sceneItemId",
+              "type": "Number",
+              "description": "Numeric ID of the scene item",
+              "required": true,
+              "valueRestrictions": ">= 0",
+              "defaultBehavior": "N/A"
+            },
+            {
+              "name": "sceneItemBlendMethod",
+              "type": "String",
+              "description": "New blend method",
               "required": true,
               "valueRestrictions": "None",
               "defaultBehavior": "N/A"
